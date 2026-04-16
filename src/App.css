@@ -1,0 +1,42 @@
+/* App.css - Component-level overrides (global styles are in index.css) */
+
+/* Page transition wrapper */
+.page-enter {
+  animation: fadeInUp 0.4s ease forwards;
+}
+
+/* Voice page specific layout */
+.voice-page {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Responsive grid breakpoints */
+@media (max-width: 900px) {
+  .voice-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-desktop {
+    display: none !important;
+  }
+  .lang-pills-compact {
+    gap: 4px !important;
+  }
+  .lang-pill {
+    padding: 5px 10px !important;
+    font-size: 0.75rem !important;
+  }
+  .hero-title {
+    font-size: 2rem !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .feature-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
